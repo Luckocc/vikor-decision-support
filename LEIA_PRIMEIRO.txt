@@ -1,0 +1,16 @@
+VIKOR - COMO INICIAR (WINDOWS) - VERSAO 3
+
+1. Instale Python 3.10+ em https://www.python.org/downloads/
+2. Instale Node.js LTS em https://nodejs.org/
+3. Extraia TODO O ZIP e abra a pasta vikor-decision-support.
+4. De dois cliques em INICIAR_VIKOR.bat.
+5. Na primeira vez, aguarde as instalacoes (internet necessaria).
+6. O programa testa os servidores e abre http://127.0.0.1:5173/
+7. Deixe as janelas VIKOR Backend e VIKOR Frontend abertas.
+
+SE NAO ABRIR:
+- Leia o erro mostrado na janela VIKOR - Inicializacao e diagnostico.
+- Verifique se as janelas VIKOR Backend e VIKOR Frontend mostram erros.
+- Tire uma foto da janela de erro e envie para corrigirmos.
+- Portas 8000 e 5173 precisam estar livres.
+- Nao execute o .bat dentro do ZIP: primeiro extraia toda a pasta.

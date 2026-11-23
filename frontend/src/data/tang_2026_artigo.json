@@ -1,0 +1,211 @@
+{
+  "article": {
+    "title": "Water treatment chemical supply chain disruption risk assessment and mitigation strategy ranking using BWM–VIKOR",
+    "authors": "Tang et al.",
+    "journal": "Scientific Reports",
+    "year": 2026,
+    "doi": "10.1038/s41598-026-45086-z",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13168681/",
+    "sources": {
+      "weights": "Tabela 2",
+      "matrix": "Tabela 6",
+      "results": "Tabela 7",
+      "compromise": "Tabela 8"
+    },
+    "scope": "Reprodução da etapa VIKOR usando os pesos BWM publicados; não reproduz o processo BWM."
+  },
+  "criteria": [
+    {
+      "name": "C1 - Proteção à saúde pública",
+      "weight": 0.26,
+      "direction": "benefit"
+    },
+    {
+      "name": "C2 - Continuidade do serviço",
+      "weight": 0.18,
+      "direction": "benefit"
+    },
+    {
+      "name": "C3 - Recuperação e flexibilidade",
+      "weight": 0.16,
+      "direction": "benefit"
+    },
+    {
+      "name": "C4 - Redução da vulnerabilidade",
+      "weight": 0.14,
+      "direction": "benefit"
+    },
+    {
+      "name": "C5 - Viabilidade de implementação",
+      "weight": 0.1,
+      "direction": "benefit"
+    },
+    {
+      "name": "C6 - Custo e recursos",
+      "weight": 0.09,
+      "direction": "cost"
+    },
+    {
+      "name": "C7 - Impacto ambiental e segurança",
+      "weight": 0.07,
+      "direction": "cost"
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "A1",
+      "values": [
+        4,
+        4,
+        3,
+        5,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "A2",
+      "values": [
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "A3",
+      "values": [
+        3,
+        4,
+        3,
+        4,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "A4",
+      "values": [
+        4,
+        3,
+        5,
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "A5",
+      "values": [
+        3,
+        3,
+        3,
+        4,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "A6",
+      "values": [
+        5,
+        3,
+        3,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "A7",
+      "values": [
+        3,
+        4,
+        4,
+        4,
+        3,
+        1,
+        1
+      ]
+    }
+  ],
+  "v": 0.5,
+  "alternative_descriptions": {
+    "A1": "Dupla fonte de suprimento e pré-qualificação de fornecedores",
+    "A2": "Estoque de segurança e redesenho da política de reposição",
+    "A3": "Fortalecimento dos contratos e garantias de entrega",
+    "A4": "Substituição aprovada e flexibilidade dos processos",
+    "A5": "Monitoramento de fornecedores e alertas antecipados",
+    "A6": "Fortalecimento do controle de qualidade no recebimento",
+    "A7": "Cooperação e compartilhamento entre concessionárias"
+  },
+  "published_results": [
+    {
+      "alternative": "A1",
+      "S": 0.563,
+      "R": 0.16,
+      "Q": 0.083,
+      "rank": 1
+    },
+    {
+      "alternative": "A2",
+      "S": 0.61,
+      "R": 0.14,
+      "Q": 0.219,
+      "rank": 2
+    },
+    {
+      "alternative": "A4",
+      "S": 0.603,
+      "R": 0.18,
+      "Q": 0.354,
+      "rank": 3
+    },
+    {
+      "alternative": "A6",
+      "S": 0.613,
+      "R": 0.18,
+      "Q": 0.401,
+      "rank": 4
+    },
+    {
+      "alternative": "A7",
+      "S": 0.6,
+      "R": 0.26,
+      "Q": 0.672,
+      "rank": 5
+    },
+    {
+      "alternative": "A3",
+      "S": 0.66,
+      "R": 0.26,
+      "Q": 0.953,
+      "rank": 6
+    },
+    {
+      "alternative": "A5",
+      "S": 0.67,
+      "R": 0.26,
+      "Q": 1.0,
+      "rank": 7
+    }
+  ],
+  "published_conditions": {
+    "C1_acceptable_advantage": false,
+    "C2_acceptable_stability": true,
+    "DQ": 0.1667,
+    "Q_gap_top_two": 0.1354,
+    "compromise_set": [
+      "A1",
+      "A2"
+    ]
+  }
+}

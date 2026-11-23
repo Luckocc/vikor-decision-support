@@ -1,0 +1,13 @@
+{
+ "v": 0.5,
+ "criteria": [
+   {"name":"Preço", "weight":0.4, "direction":"cost"},
+   {"name":"Desempenho", "weight":0.4, "direction":"benefit"},
+   {"name":"Bateria", "weight":0.2, "direction":"benefit"}
+ ],
+ "alternatives": [
+   {"name":"Notebook A", "values":[3000,6,6]},
+   {"name":"Notebook B", "values":[3500,10,10]},
+   {"name":"Notebook C", "values":[4000,6,8]}
+ ]
+}

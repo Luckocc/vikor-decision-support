@@ -1,0 +1,9 @@
+# Render Blueprint — criar via New > Blueprint e selecionar o repositório GitHub.
+services:
+  - type: web
+    name: vikor-decision-support-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
