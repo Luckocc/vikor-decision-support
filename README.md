@@ -1,6 +1,24 @@
-# VIKOR Decision Support — Fase 2
+# VIKOR Decision Support
 
-Protótipo funcional de aplicação Web para tomada de decisão multicritério usando o **VIKOR clássico**, com React + Vite + TypeScript no frontend e FastAPI + NumPy no backend.
+Aplicação web de apoio à decisão multicritério com o **VIKOR clássico**, com React + Vite + TypeScript no frontend e FastAPI + NumPy no backend.
+
+## Demonstração (produção)
+
+- **Aplicação:** https://vikor-decision-support-fawn.vercel.app/
+- **API (Swagger):** https://vikor-decision-support.onrender.com/docs
+- **Artigo base do método:** Opricovic, S.; Tzeng, G.-H. (2004). https://doi.org/10.1016/S0377-2217(03)00020-1
+- **Artigo aplicado reproduzido:** Tang et al. (2026). https://doi.org/10.1038/s41598-026-45086-z
+
+> O backend roda no plano gratuito do Render: a primeira requisição pode levar cerca de 1 minuto para "acordar" o serviço.
+
+## Como usar
+
+1. Abra a aplicação e clique em **Carregar artigo científico** (ou em um exemplo didático, como os notebooks).
+2. Para dados próprios, cadastre alternativas e critérios, ou importe um CSV.
+3. Para cada critério, defina o **peso** e a **direção** (custo = menor é melhor; benefício = maior é melhor). Ao importar CSV, revise esses dois campos.
+4. Ajuste o parâmetro **v** entre 0 e 1 (0,5 equilibra o resultado global e o pior desvio).
+5. Clique em **Calcular VIKOR** e leia o ranking (S, R e Q), as condições C1 e C2 e a solução de compromisso.
+6. Exporte o ranking e os resultados em CSV.
 
 ## Escopo implementado
 
@@ -111,9 +129,9 @@ Importar o CSV cria os critérios automaticamente com pesos iguais e direção `
 
 O candidato é um **modelo híbrido BWM–VIKOR**. Para reproduzir a etapa VIKOR, os pesos BWM publicados devem ser fornecidos como entrada. Implementar BWM só será necessário se o projeto também exigir reproduzir a etapa de obtenção dos pesos. A matriz, os pesos, as direções e os valores S/R/Q do cenário-base foram reconciliados numericamente. Há divergência na Tabela 10 para `v=1`: veja `VALIDACAO_CIENTIFICA.md` para explicação.
 
-## Publicação GitHub + Render + Vercel (configuração pronta; publicação ainda pendente)
+## Publicação GitHub + Render + Vercel (publicado em produção)
 
-Leia **`DEPLOY_PASSO_A_PASSO.md`**. O projeto inclui `render.yaml` (Blueprint do backend), `frontend/vercel.json` (build/SPA do Vite), workflow `.github/workflows/check.yml` (testes em cada push) e `VERIFICAR_ANTES_PUBLICAR.bat` (teste pré-deploy no Windows). O backend pode receber domínios adicionais por `CORS_ORIGINS`; o frontend precisa da variável `VITE_API_URL` com o endereço HTTPS real do backend, definida na Vercel **antes do deploy**. Nenhum serviço público foi criado nesta etapa.
+Leia **`DEPLOY_PASSO_A_PASSO.md`**. O projeto inclui `render.yaml` (Blueprint do backend), `frontend/vercel.json` (build/SPA do Vite), workflow `.github/workflows/check.yml` (testes em cada push) e `VERIFICAR_ANTES_PUBLICAR.bat` (teste pré-deploy no Windows). O backend pode receber domínios adicionais por `CORS_ORIGINS`; o frontend precisa da variável `VITE_API_URL` com o endereço HTTPS real do backend, definida na Vercel **antes do deploy**.
 
 ## Riscos e validações adicionais
 
